@@ -1,0 +1,16 @@
+{
+  "name": "tryon-virtual-try-on",
+  "version": "1.1.0",
+  "private": true,
+  "description": "TryOn Virtual for WooCommerce: admin app and block source.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint:js": "wp-scripts lint-js src",
+    "make-pot": "wp i18n make-pot . languages/tryon-virtual-try-on.pot --exclude=node_modules,build/admin/*.map"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0"
+  }
+}

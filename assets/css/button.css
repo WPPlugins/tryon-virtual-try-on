@@ -1,0 +1,61 @@
+/* TryOn Virtual: the try-on button on product pages.
+ * Selectors carry the wrapper so theme button resets (which often target `button` or
+ * `.entry-content button`) do not win over the merchant's colors. */
+
+.tryon-virtual-button-wrap {
+	display: flex;
+	margin: 12px 0 16px;
+	clear: both;
+}
+
+.tryon-virtual-button-wrap.tryon-virtual-align-left { justify-content: flex-start; }
+.tryon-virtual-button-wrap.tryon-virtual-align-center { justify-content: center; }
+.tryon-virtual-button-wrap.tryon-virtual-align-right { justify-content: flex-end; }
+
+.tryon-virtual-button-wrap .tryon-virtual-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 12px 24px;
+	min-height: 44px;
+	font: inherit;
+	font-size: 1rem;
+	font-weight: 600;
+	line-height: 1.2;
+	letter-spacing: normal;
+	text-transform: none;
+	text-decoration: none;
+	color: var(--tryon-virtual-text, #fff);
+	background: var(--tryon-virtual-bg, #111);
+	border: 1px solid var(--tryon-virtual-border, #111);
+	border-radius: var(--tryon-virtual-radius, 4px);
+	box-shadow: none;
+	cursor: pointer;
+	transition: opacity 0.15s ease, transform 0.15s ease;
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+.tryon-virtual-button-wrap .tryon-virtual-button:hover { opacity: 0.88; }
+.tryon-virtual-button-wrap .tryon-virtual-button:active { transform: translateY(1px); }
+
+.tryon-virtual-button-wrap .tryon-virtual-button:focus-visible {
+	outline: 2px solid var(--tryon-virtual-bg, #111);
+	outline-offset: 2px;
+}
+
+.tryon-virtual-button-wrap .tryon-virtual-button.tryon-virtual-full { width: 100%; }
+
+.tryon-virtual-button-wrap .tryon-virtual-size-small { padding: 8px 16px; min-height: 36px; font-size: 0.875rem; }
+.tryon-virtual-button-wrap .tryon-virtual-size-large { padding: 16px 32px; min-height: 52px; font-size: 1.125rem; }
+
+.tryon-virtual-button-wrap .tryon-virtual-button__icon { flex: none; }
+
+.tryon-virtual-button-wrap .tryon-virtual-button[aria-busy="true"] { opacity: 0.7; cursor: progress; }
+
+@media (prefers-reduced-motion: reduce) {
+	.tryon-virtual-button-wrap .tryon-virtual-button { transition: none; }
+}

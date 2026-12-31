@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "tryon-virtual/try-on-button",
+	"version": "1.0.0",
+	"title": "TryOn Button",
+	"category": "woocommerce",
+	"icon": "visibility",
+	"description": "The virtual try-on button. Shows only on product pages where try-on is switched on and ready.",
+	"keywords": [ "try on", "virtual", "fitting room" ],
+	"textdomain": "tryon-virtual-try-on",
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"reusable": false
+	},
+	"blockHooks": {
+		"woocommerce/add-to-cart-form": "after",
+		"woocommerce/add-to-cart-with-options": "after"
+	},
+	"usesContext": [ "postId", "postType" ],
+	"editorScript": "file:./index.js"
+}
